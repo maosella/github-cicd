@@ -12,6 +12,7 @@ permissions:
 jobs:
   upload:
     runs-on: ubuntu-latest
+    environment: AWS_REGION
     steps:
       - uses: actions/checkout@v4
 
